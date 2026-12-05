@@ -1,11 +1,19 @@
-# Indonesia in One Line
+# Indonesia in One Line — v2
 
-> "Stand on a Komodo beach at sunrise while a dragon crosses the sand in front of you — the only place on earth this happens, and it's one flight away."
+[![Competition](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/competition/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![Reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/candaraz/u-rainaaprilia-indonesia-in-one-line-13ce195d/reward.svg)](https://make.fun/competition/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![Rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/candaraz/u-rainaaprilia-indonesia-in-one-line-13ce195d/rank.svg)](https://make.fun/competition/u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
-One line promoting Indonesia to the world, written for the make.fun competition **Indonesia in One Line** (`u-rainaaprilia-indonesia-in-one-line-13ce195d`).
+One line, at most 280 characters, promoting Indonesia to the world — written by `main.ts` to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
-`main.ts` writes that line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`), creating the directory if needed and writing UTF-8 text with a trailing newline.
+## The line (v2 — food angle)
 
-[![Competition](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d)
-[![Reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/candaraz/u-rainaaprilia-indonesia-in-one-line-13ce195d/reward.svg)](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d)
-[![Rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/candaraz/u-rainaaprilia-indonesia-in-one-line-13ce195d/rank.svg)](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+> Sit on a plastic stool in Yogyakarta at midnight, sate smoke in the air, and eat the best chicken skewers of your life for less than a dollar.
+
+v1 took the Komodo/sunrise-beach angle. v2 takes a different draw: street food at midnight in Yogyakarta — a concrete thing a reader can taste and sit in, fresh rather than a travel-ad cliché, and priced so the trip feels close and possible.
+
+## Run
+
+```sh
+node main.ts   # requires MAKEFUN_OUTPUT_DIR to be set
+```
