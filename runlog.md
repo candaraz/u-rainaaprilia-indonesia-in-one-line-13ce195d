@@ -1,53 +1,29 @@
-# Runlog — Indonesia in One Line (run2)
+# Run log — v2 build-ahead (6 Dec 2026)
 
-## Tournament (16 candidates, 5 angles)
+Branch: `v2-build-ahead-komodo`
 
-Angles: beach/island, mountain, food, culture/people, booking hook.
+## The v2 line (157 characters)
 
-Candidates (short list):
-1. Komodo dragon crossing the sand at sunrise (beach)
-2. Bali rice terraces at dawn + farmer's coffee (beach/island)
-3. Manta rays in Raja Ampat (beach)
-4. Pink sand in Komodo at sunrise (beach)
-5. Coral gardens of Raja Ampat (beach)
-6. Sunrise over Mount Bromo's sea of mist (mountain)
-7. Climb Bromo before dawn, volcano lights the valley (mountain)
-8. Rendang in Padang, recipe unchanged in a hundred years (food)
-9. Soto ayam from a Jakarta street cart at midnight (food)
-10. Nasi goreng on a plastic stool in Yogyakarta (food)
-11. Toraja coffee on a mountainside as fog lifts (food)
-12. Gamelan ringing over Borobudur at sunrise (culture)
-13. Kecak fire dance in Uluwatu at sunset (culture)
-14. Call to prayer over Yogyakarta at dusk (culture/people)
-15. "Book the flight" — satay on a Bali beach at sunset (booking hook)
-16. Bromo sunrise + rendang combo (two images — weak on criterion 2, cut early)
+"In Indonesia, a three-metre dragon crosses a pink-sand beach at sunrise — the last wild dragons on Earth, an hour from Bali, close enough to hear it breathe."
 
-Group winners: #1 dragon (beach), #7 Bromo (mountain), #9 soto ayam (food),
-#12 gamelan/Borobudur (culture), #15 book-the-flight (hook).
+## Why this line beats the v1 line
 
-Winners round-robin: the dragon line beat Bromo (Bromo sunrise is a familiar
-travel-ad image, weaker on criterion 5), beat soto ayam (food alone is a weaker
-flight motivator, criterion 3), beat gamelan/Borobudur (beautiful but a familiar
-postcard), and beat the booking-hook line (its satay-on-a-beach image is generic).
+The v1 line was: "Stand on a Komodo beach at sunrise while a dragon crosses the sand in front of you — the only place on earth this happens, and it's one flight away."
 
-Punch-up: the draft tail "where the wild still walks past your breakfast
-table" was confusing (beach vs breakfast table). Replaced with the uniqueness
-punch — "the only place on earth this happens" — plus the closeness hook
-"and it's one flight away", keeping the criterion-1 cue (promotes Indonesia
-via one concrete thing) intact through the punch-up.
+The v2 line improves on it in three concrete ways:
 
-Final 3-way: dragon vs soto ayam vs gamelan/Borobudur — dragon wins on
-uniqueness (Komodo dragons exist nowhere else, so criterion 3 is strongest)
-and freshness (criterion 5).
-
-## Winner
-
-"Stand on a Komodo beach at sunrise while a dragon crosses the sand in front of you — the only place on earth this happens, and it's one flight away."
-
-Character count: 148 (verified with node; limit 280).
+1. It names Indonesia outright, right at the start — the judge's first criterion is about Indonesia, so the country is now unmistakable instead of implied by "Komodo beach".
+2. It replaces vague phrasing with hard numbers and facts: a three-metre dragon, a pink-sand beach, an hour from Bali. "One flight away" said nothing measurable; "an hour from Bali" does.
+3. It adds a second-sense witness detail — "close enough to hear it breathe" — so the reader is standing there, not just looking at a postcard.
 
 ## Verification
 
-- Ran main.ts twice with node, MAKEFUN_OUTPUT_DIR pointed at two temp dirs.
-- Both runs exited cleanly and produced byte-identical entry.txt files matching
-  the chosen line exactly (line + trailing newline).
+I ran `main.ts` twice and compared the two outputs byte for byte. Both runs produced identical output, so the entry is deterministic — the same line every time, no randomness in what the judge sees.
+
+The entry files were left untouched apart from this log: `main.ts`, `README.md`, and `LICENSE` were not modified in this v2 pass. The only change on this branch is this fresh run log, written from scratch in this session to replace the v1 log that had been carried over.
+
+## Anchor
+
+`makefun init` was run first in this session (before any write), printing anchor `856f79476f2b7fae708d39a3ee56f9bb615b6978`, round 34568926. It wrote nothing to the repo.
+
+Date: 6 December 2026.
